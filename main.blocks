@@ -1,0 +1,52 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="E_daRDQ1{X7A]i#0guSd">castno</variable><variable id="I*h`^O1$IT{Tvjkv$q;:">cast</variable></variables><comment id="^ZVd;/n$5yZ}~`i#/+Q5" x="486" y="-176" w="423" h="340">The project shows the use of an array of images,whis is not trivial.
+To create the array use the block "set &lt;variable&gt; to xyz".
+Then add an empty array in the "to" place.
+Use the + sign to extend the array.
+Place a "create image" in the every empty space of the array.
+Expand the array as often as you want to add items (images) to the array.
+Edit the images.
+When calling an element of the array be aware that computers start counting at "0"!
+
+Instead of the "forever" loop you can just as well use an event.</comment><block type="pxt-on-start" id="KZt*:$F7]#o=y%%x73QD" x="-397" y="-431"><statement name="HANDLER"><block type="radio_set_group" id="(+yNri2j#C/RN[n$i;T`"><value name="ID"><shadow type="math_number_minmax" id=":2v)*ld3y]?K4L#oj#b,"><mutation min="0" max="255" precision="0"></mutation><field name="SLIDER">1</field></shadow></value><next><block type="variables_set" id="c-UX7x6d!^,U?`I?.o`D"><field name="VAR" id="I*h`^O1$IT{Tvjkv$q;:">cast</field><value name="VALUE"><shadow type="math_number" id="w{3akMm)b_/8m02-z$_|"><field name="NUM">0</field></shadow><block type="lists_create_with" id="_/%,H^ld_:6/IzYueTxY" inline="false"><mutation items="6" horizontalafter="3"></mutation><value name="ADD0"><block type="device_build_image" id="a;C~@I2rdnJuY0xrH5+;"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . # . . 
+        . . . . . 
+        . . . . .
+        `</field></block></value><value name="ADD1"><block type="device_build_image" id="yVzv]T)e|H:!AK}7M#9p"><field name="LEDS">`
+        . . # . . 
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . # . .
+        `</field></block></value><value name="ADD2"><block type="device_build_image" id="M9L-mCd%W[%+G{^Ghe=d"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        # . # . # 
+        . . . . . 
+        . . . . .
+        `</field></block></value><value name="ADD3"><block type="device_build_image" id="E0X#N!NS_D!J1NvB.I7H"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . . . . . 
+        . # . # . 
+        . . . . .
+        `</field></block></value><value name="ADD4"><block type="device_build_image" id=")oA`|s+lDjwbY-[6?|`M"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . . # . . 
+        . # . # . 
+        . . . . .
+        `</field></block></value><value name="ADD5"><block type="device_build_image" id="DXsX6mbk+W!hC;@.QYl3"><field name="LEDS">`
+        . # . # . 
+        . . . . . 
+        . # . # . 
+        . . . . . 
+        . # . # .
+        `</field></block></value></block></value><next><block type="device_show_leds" id="?SDg0p4J(Jd]u)r]CNoo"><field name="LEDS">`
+        . . . . . 
+        . # # # . 
+        . # # # . 
+        . # # # . 
+        . . . . .
+        `</field></block></next></block></next></block></statement></block><block type="device_forever" id="[cJ{6|Fb^wEt_9_uGBS$" x="0" y="0"><statement name="HANDLER"><block type="controls_if" id="DSdPH!YHx[$k(Eo|:2V-"><value name="IF0"><shadow type="logic_boolean" id="epW2mJ_I_/iGjIn]@c7N"><field name="BOOL">TRUE</field></shadow><block type="deviceisgesture" id="=UYD:?[/bDuu9qW|Q9Sc"><field name="gesture">Gesture.Shake</field></block></value><statement name="DO0"><block type="device_set_led_color" id="RLZ,k+_?:aGEJzK*`Td7"><value name="color"><shadow type="colorNumberPicker" id="(%HH!VTajvi=VN/uc4tb"><field name="value">0xff0000</field></shadow></value><next><block type="variables_set" id="tLPX1]OtuoiTM?%9x!xP"><field name="VAR" id="E_daRDQ1{X7A]i#0guSd">castno</field><value name="VALUE"><shadow type="math_number" id=")^6^Tm4bDirjNBKI]l9r"><field name="NUM">0</field></shadow><block type="device_random" id="_yQUem]oa/=#!++Bo563"><value name="min"><shadow type="math_number" id="sPD[P@Rmz$2MoxZw;vHh"><field name="NUM">0</field></shadow></value><value name="limit"><shadow type="math_number" id="@3fEvCY5LY7i8euwDOid"><field name="NUM">5</field></shadow></value></block></value><next><block type="device_show_image_offset" id="r~m+g6zCxux|PbV[7#mf"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="sprite"><block type="lists_index_get" id="Xj|Lv{c`k1MrYWk5e?MA"><value name="LIST"><block type="variables_get" id="_Z:4VVd8fzfkI|,A}?*p"><field name="VAR" id="I*h`^O1$IT{Tvjkv$q;:">cast</field></block></value><value name="INDEX"><shadow type="math_number" id="NGTEboePdV,;$~x(]g,W"><field name="NUM">0</field></shadow><block type="variables_get" id="YBlupPf=w|+bN2C[XNqz"><field name="VAR" id="E_daRDQ1{X7A]i#0guSd">castno</field></block></value></block></value><value name="offset"><shadow type="math_number" id="b;ogm~L3K;y?~Z-D4JjP"><field name="NUM">0</field></shadow></value><next><block type="device_pause" id="TNVIC~`SE)@@qhS{Sl})"><value name="pause"><shadow type="timePicker" id="?v(8}Yc-#*7kV+cL]1mN"><field name="ms">2000</field></shadow></value><next><block type="device_set_led_color" id="|)C^fB*#SPL%Gr.)Z:lI"><value name="color"><shadow type="colorNumberPicker" id="+;|doXC=.RZ[$/:,oum2"><field name="value">0x00ff00</field></shadow></value></block></next></block></next></block></next></block></next></block></statement></block></statement></block></xml>
